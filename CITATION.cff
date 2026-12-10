@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data, cite the released Zenodo record."
+title: "Lester Lorch Park Trail Suitability and Pathway Planning"
+type: dataset
+version: "1.0.0"
+doi: "10.5281/zenodo.25021774"
+authors:
+  - family-names: Frimpong
+    given-names: Kwadwo
+    affiliation: The University of Texas at Dallas
+  - family-names: Riaz
+    given-names: Samia
+    affiliation: The University of Texas at Dallas
+  - family-names: Boronski
+    given-names: Allie
+    affiliation: The University of Texas at Dallas
+  - family-names: Pawlak
+    given-names: Cole
+    affiliation: The University of Texas at Dallas
+  - family-names: Story
+    given-names: Harlee
+    affiliation: The University of Texas at Dallas

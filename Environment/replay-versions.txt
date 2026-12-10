@@ -1,0 +1,17 @@
+Python 3.10.0
+geopandas==1.1.2
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.8
+rasterio==1.4.4
+pyogrio==0.12.1
+shapely==2.1.2
+pyproj==3.7.1
+scipy==1.15.3
+scikit-learn==1.7.2
+ipython==8.38.0
+nbformat==5.10.4
+whitebox==2.3.6
+laspy==2.7.0
+lazrs==0.8.2
+WhiteboxTools engine: 2.4.0

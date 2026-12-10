@@ -1,0 +1,18 @@
+# Local datasets and generated outputs are archived separately in Zenodo.
+/Data/
+/Outputs/
+/Reports/
+*.zip
+*.tif
+*.tiff
+*.laz
+*.las
+*.gpkg
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.DS_Store

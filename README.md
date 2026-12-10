@@ -1,6 +1,6 @@
 # Lester Lorch Park Trail Suitability and Pathway Planning
 
-Cedar Hill, Texas. Research data, planning layers and analytical materials prepared by the AI4ESS Section E3 project team at The University of Texas at Dallas. Reserved DOI `10.5281/zenodo.25021774`. Version 1.0.0 deposit candidate.
+Cedar Hill, Texas. Research data, planning layers and analytical materials prepared by the AI4ESS Section E3 project team at The University of Texas at Dallas. Version 1.0.0. Research archive: [Zenodo DOI 10.5281/zenodo.25021774](https://doi.org/10.5281/zenodo.25021774). Publication was reported by the project contact on December 9, 2026; independent DOI resolution has not yet been confirmed.
 
 ## Files
 
@@ -22,15 +22,19 @@ Provider attribution and the scope of the local replay are documented separately
 
 ## Licensing and release status
 
-Proposed terms, approved by the project contact on December 9, 2026: MIT for independently authored project code; CC BY 4.0 for team-created research data, maps and documentation. The adapted OpenTopography canopy-height notebook retains GNU GPL version 3, and all third-party materials retain their original terms. See `CODE_LICENSE_SCOPE.md`, `LICENSE_CODE.txt`, `LICENSE_OPENTOPOGRAPHY_GPL3.txt`, and `DATA_SOURCES.md`. Other rights-holder approvals and final publication authorization remain to be confirmed. This is a private deposit candidate.
+Release terms, with team approval confirmed by the project contact on December 9, 2026: MIT for independently authored project code; CC BY 4.0 for team-created research data, maps and documentation. The adapted OpenTopography canopy-height notebook retains GNU GPL version 3, and all third-party materials retain their original terms. See `CODE_LICENSE_SCOPE.md`, `LICENSE_CODE.txt`, `LICENSE_OPENTOPOGRAPHY_GPL3.txt`, and `DATA_SOURCES.md`. The project contact confirmed team authorization for public release. Third-party materials remain subject to their original terms. Some archived documentation retains its pre-publication wording as a record of preparation.
 
 ## GitHub code companion
 
-This private GitHub repository contains the analytical code and documentation only. The seven full data and code archives are being prepared for Zenodo (reserved DOI `10.5281/zenodo.25021774`, not registered until publication). No large geospatial datasets or field observation records are stored here. When the Zenodo record is released, obtain the seven ZIPs there, extract them into a separate shared project root, and follow [the reproducibility guide](REPRODUCIBILITY.md). The file inventory describes the full Zenodo package, not just this code repository. Do not run notebooks against original project files.
+This public GitHub repository contains the analytical code and documentation only. The seven full data and code archives are associated with the [Zenodo record](https://doi.org/10.5281/zenodo.25021774). No large geospatial datasets or field observation records are stored here. Obtain the seven ZIPs from Zenodo once the link is accessible, extract them into a separate shared project root, and follow [the reproducibility guide](REPRODUCIBILITY.md). The file inventory describes the full Zenodo package, not just this code repository. Do not run notebooks against original project files.
 
 - [Project StoryMap](https://storymaps.arcgis.com/stories/9a80cdcf6b234273912061072808be55)
 - [Interactive web application](https://experience.arcgis.com/experience/cb0510f7e34f4035bbce2eecbd300cb0/)
 - [Code license scope](CODE_LICENSE_SCOPE.md)
 - [Reproducibility guide](REPRODUCIBILITY.md)
 
-The existing notebooks retain their archived paths and documented replay limitations. This GitHub README adds code-repository instructions; the archived README remains unchanged in Zenodo. Team approval for public release is outstanding.
+The existing notebooks retain their archived paths and documented replay limitations. This GitHub README adds code-repository instructions; the archived README remains unchanged in Zenodo. Team approval for public release has been confirmed by the project contact.
+
+## Citation
+
+Frimpong, K., Riaz, S., Boronski, A., Pawlak, C., & Story, H. (2026). *Lester Lorch Park Trail Suitability and Pathway Planning: Geospatial Datasets, Analytical Workflows, and Field Observations* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25021774
